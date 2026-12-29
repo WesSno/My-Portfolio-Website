@@ -7,7 +7,7 @@ function Navbar({ theme, setTheme }) {
   return (
     <header className="sticky top-0 z-50 border-b dark:border-b-white flex items-center justify-between p-4 bg-white dark:bg-gray-900 transition">
       <a className="dev-name text-gray-900 dark:text-gray-50" href="#home">
-        <h1 className="uppercase font-bold tracking-tight">
+        <h1 className="uppercase font-bold tracking-tight md:text-3xl">
           Kofi <span className="text-blue-600">.</span>
         </h1>
       </a>
@@ -15,11 +15,11 @@ function Navbar({ theme, setTheme }) {
       {/********** DESKTOP NAVIGATION *************/}
       <div className="linksandthemes flex items-center gap-2">
         <nav className="desktop-nav hidden md:flex uppercase">
-          <ul className="flex gap-2">
+          <ul className="flex gap-6">
             <li>
               <a
                 href="#about"
-                className="hover:text-blue-600 dark:hover:text-blue-400 transition"
+                className="hover:text-blue-600 dark:hover:text-blue-400 text-gray-600 dark:text-gray-400 transition"
               >
                 About
               </a>
@@ -27,7 +27,7 @@ function Navbar({ theme, setTheme }) {
             <li>
               <a
                 href="#projects"
-                className="hover:text-blue-600 dark:hover:text-blue-400 transition"
+                className="hover:text-blue-600 dark:hover:text-blue-400 text-gray-600 dark:text-gray-400 transition"
               >
                 Projects
               </a>
@@ -35,7 +35,7 @@ function Navbar({ theme, setTheme }) {
             <li>
               <a
                 href="#skills"
-                className="hover:text-blue-600 dark:hover:text-blue-400 transition"
+                className="hover:text-blue-600 dark:hover:text-blue-400 text-gray-600 dark:text-gray-400 transition"
               >
                 Skills
               </a>
@@ -43,7 +43,7 @@ function Navbar({ theme, setTheme }) {
             <li>
               <a
                 href="#contact"
-                className="hover:text-blue-600 dark:hover:text-blue-400 transition"
+                className="hover:text-blue-600 dark:hover:text-blue-400 text-gray-600 dark:text-gray-400 transition"
               >
                 Contact
               </a>
@@ -79,10 +79,10 @@ function Navbar({ theme, setTheme }) {
 
       {isMenuOpen && (
         <div
-          className="mobile-nav absolute grid place-content-center right-2/4 top-15 translate-x-2/4 px-4 py-2 rounded bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 
+          className="mobile-nav absolute grid place-content-center right-2/4 top-20 translate-x-2/4 py-4 rounded bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 
         text-sm font-medium w-3/4 md:hidden "
         >
-          <ul className="grid gap-2.5 uppercase">
+          <ul className="grid gap-2.5 uppercase ">
             <li>
               <a
                 href="#about"

@@ -1,5 +1,7 @@
 import { useState, useEffect } from "react";
 import Navbar from "./components/Header";
+import Intro from "./components/Hero";
+import About from "./components/About";
 import "./App.css";
 
 function App() {
@@ -14,8 +16,12 @@ function App() {
   }, [theme]);
 
   return (
-    <div className="app min-h-screen bg-white dark:bg-gray-900 transition sm:w-11/12 md:w-10/12 m-auto">
-      <Navbar theme={theme} setTheme={setTheme} />
+    <div className="app min-h-screen bg-white dark:bg-gray-900 transition">
+      <main className="max-w-4xl m-auto">
+        <Navbar theme={theme} setTheme={setTheme} />
+        <Intro />
+        <About />
+      </main>
     </div>
   );
 }
