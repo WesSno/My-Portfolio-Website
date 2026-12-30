@@ -2,6 +2,8 @@ import { useState, useEffect } from "react";
 import Navbar from "./components/Header";
 import Intro from "./components/Hero";
 import About from "./components/About";
+import Projects from "./components/Projects";
+import Skills from "./components/Skills";
 import "./App.css";
 
 function App() {
@@ -21,6 +23,8 @@ function App() {
         <Navbar theme={theme} setTheme={setTheme} />
         <Intro />
         <About />
+        <Projects />
+        <Skills />
       </main>
     </div>
   );

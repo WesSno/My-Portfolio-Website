@@ -2,7 +2,7 @@ function About() {
   return (
     <section
       id="about"
-      className="px-6 py-20 scroll-mt-24 bg-gray-100 dark:bg-gray-800"
+      className="px-6 py-20 scroll-mt-24 bg-gray-100 dark:bg-gray-800 transition-colors"
     >
       <div className="max-w-4xl mx-auto">
         <p className="text-blue-600 dark:text-blue-400 font-medium mb-2">
