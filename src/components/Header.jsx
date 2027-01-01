@@ -7,7 +7,7 @@ function Navbar({ theme, setTheme }) {
   return (
     <header className="sticky top-0 z-50 border-b dark:border-b-white flex items-center justify-between p-4 bg-white dark:bg-gray-900 transition">
       <a className="dev-name text-gray-900 dark:text-gray-50" href="#home">
-        <h1 className="uppercase font-bold tracking-tight md:text-3xl">
+        <h1 className="uppercase font-bold tracking-tight text-xl md:text-3xl">
           Kofi <span className="text-blue-600">.</span>
         </h1>
       </a>
